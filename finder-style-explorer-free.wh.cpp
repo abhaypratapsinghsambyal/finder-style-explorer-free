@@ -5,6 +5,7 @@
 // @version         1.3.0
 // @author          Abhay
 // @github          https://github.com/abhaypratapsinghsambyal
+// @license         MIT
 // @include         explorer.exe
 // @architecture    amd64
 // @compilerOptions -ldwmapi -ld2d1 -ldwrite -lwindowsapp -luser32 -lgdi32 -lshell32 -lshlwapi -lole32 -loleaut32 -lcomctl32 -luxtheme -luuid -ladvapi32 -lmsimg32
@@ -14,7 +15,7 @@
 /*
 # Finder-style Explorer for Windows (Free)
 
-The free edition stays light even when Windows is dark. Paid edition planned; only the free source is available here. This project is unofficial and not affiliated with Apple.
+The mod stays light even when Windows is dark. This project is unofficial and not affiliated with Apple. The project page, installation notes and updates are available [on GitHub](https://github.com/abhaypratapsinghsambyal/finder-style-explorer-free).
 
 Finder-inspired Explorer 1.3.0 for x64 Windows 11. Developed by Abhay with AI assistance.
 - Rename a single filesystem item using F2 or the Rename context menu; Enter saves, Esc or clicking away cancels. Turn off other Explorer mods during live testing.
@@ -34,6 +35,30 @@ Finder-inspired Explorer 1.3.0 for x64 Windows 11. Developed by Abhay with AI as
   and folders without a compatible view use native Explorer.
 */
 // ==/WindhawkModReadme==
+
+/*
+MIT License
+
+Copyright (c) 2026 Abhay
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+*/
 
 // ==WindhawkModSettings==
 /*
